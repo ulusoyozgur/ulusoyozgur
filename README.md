@@ -18,6 +18,16 @@
 <a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo" /></a>&nbsp;&nbsp;&nbsp;<a href="https://supabase.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo" /></a>
 </p>
 <br/>
+<h3 align="left">Featured Projects:</h3>
+<p align="center">
+  <a href="https://github.com/umitcancinar/afet-rota-sistemi"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=umitcancinar&repo=afet-rota-sistemi&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=378ADD&icon_color=378ADD&text_color=c9d1d9&border_radius=10" /></a>
+  <a href="https://github.com/ulusoyozgur/CodeSense"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ulusoyozgur&repo=CodeSense&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=378ADD&icon_color=378ADD&text_color=c9d1d9&border_radius=10" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ulusoyozgur/VisionGuard"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ulusoyozgur&repo=VisionGuard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=378ADD&icon_color=378ADD&text_color=c9d1d9&border_radius=10" /></a>
+  <a href="https://github.com/ulusoyozgur/YMH219-ImageClassifier"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ulusoyozgur&repo=YMH219-ImageClassifier&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=378ADD&icon_color=378ADD&text_color=c9d1d9&border_radius=10" /></a>
+</p>
+<br/>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
