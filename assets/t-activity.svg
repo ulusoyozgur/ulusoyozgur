@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset=".5" stop-color="#A371F7"/><stop offset="1" stop-color="#F778BA"/></linearGradient>
 <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#A371F7" stop-opacity=".7"/><stop offset="1" stop-color="#A371F7" stop-opacity="0"/></linearGradient></defs>
 <text x="0" y="36" style="font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;font-size:14px;font-weight:600" fill="url(#g)">04</text>
-<text x="34" y="37" style="font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.5px" fill="#e6edf3">Activity</text>
+<style>@media (prefers-color-scheme: light){.tx{fill:#1f2328}.bd{stroke:#d0d7de}.mu{fill:#59636e}.ln{fill:#d0d7de}}</style><text class="tx" x="34" y="37" style="font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.5px" fill="#e6edf3">Activity</text>
 <rect x="157.6" y="29" width="742.4" height="1" fill="url(#ln)"/></svg>
