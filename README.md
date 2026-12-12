@@ -1,16 +1,6 @@
 <h1 align="center">Hi 👋, I'm Özgür Ulusoy</h1>
 <h3 align="center">🤖 Software Engineer exploring the intersection of AI and software development 🚀</h3>
 <br/>
-<h3 align="left">About me:</h3>
-
-- 🎓 2nd-year **Software Engineering** student at **Fırat University**, Elazığ
-- 🥈 **2nd place** at the **TUA Astro Hackathon Elazığ** with [Afet Rota Sistemi](https://github.com/umitcancinar/afet-rota-sistemi): post-earthquake safe routes using YOLOv8 + Dijkstra
-- ⚡ Building [**StandAI**](https://standai.tr) with my team: testing marketing copy on synthetic Turkish personas
-- 🚀 Member of the **Bayterek Rocket Team**, designing our rocket for **TEKNOFEST 2027**
-- 🔭 Currently working on **EduBridge AI**, an offline AI math tutor for equal access to education
-- 🧠 Also built **CodeSense** (AI code analysis in VS Code) and **FıratHub** (note-sharing platform for students)
-
-<br/>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/%C3%B6zg%C3%BCr-ulusoy-314000387/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin logo" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:ulusoyozgurr1@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="gmail logo" /></a>
