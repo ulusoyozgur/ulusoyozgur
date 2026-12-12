@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60"><defs>
-<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF" stop-opacity="0"/><stop offset=".5" stop-color="#A371F7"/><stop offset="1" stop-color="#F778BA" stop-opacity="0"/></linearGradient></defs>
-<style>@keyframes sw{from{transform:translateX(-450px)}to{transform:translateX(900px)}}.s{animation:sw 5s ease-in-out infinite}@media (prefers-color-scheme: light){.tx{fill:#1f2328}.bd{stroke:#d0d7de}.mu{fill:#59636e}.ln{fill:#d0d7de}}</style>
-<rect class="ln" x="0" y="14" width="900" height="1" fill="#1e2533"/><rect class="s" x="0" y="13" width="450" height="3" rx="1.5" fill="url(#r)"/>
-<text class="mu" x="450" y="46" text-anchor="middle" style="font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace;font-size:12.5px" fill="#8b949e">thanks for stopping by  ·  made in elazığ</text></svg>
